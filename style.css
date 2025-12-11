@@ -1,0 +1,45 @@
+body{
+     background-color: rgb(32, 122, 125);
+     font-family: 'Courier New', Courier, monospace;
+     padding: 50px;
+     
+}
+h1{
+    color: blueviolet;
+}
+h3{
+    color: brown;
+}
+ .container{
+
+    width: 300px;
+    margin: auto;
+    background-color: bisque;
+    padding: 30px;
+    box-shadow: 0 0 10px  chocolate;
+    border-radius: 10px;
+    text-align: center;
+    
+ }
+ input{
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 5px solid crimson;
+ }
+  button{
+    padding: 10px 15px;
+    background: coral;
+    color: azure;
+    border: none ;
+    border-radius: 5px;
+    cursor: pointer;
+
+  }
+  li{
+    list-style: none;
+    background-color: blueviolet;
+    padding: 10px;
+    margin-top: 5px;
+    
+  }
